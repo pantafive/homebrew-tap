@@ -1,6 +1,6 @@
 cask "fader" do
-  version "0.22.1"
-  sha256 "76de5df26cb92eb216e379b69907c1a947a12b3f393267bc060b31259de73a13"
+  version "0.22.2"
+  sha256 "8106d4bf35d5c76311efa7d0b53457d42988e72b148dcb3fbe5d382ea3d84859"
 
   url "https://github.com/pantafive/fader/releases/download/v#{version}/Fader-#{version}.dmg"
   name "Fader"
