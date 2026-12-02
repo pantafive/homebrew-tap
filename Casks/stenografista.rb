@@ -1,8 +1,9 @@
 cask "stenografista" do
-  version "1.19.0"
-  sha256 "6651d51cb29e18184d694393f2531be1abdd9cfa0377f38804fc7bcb08223388"
+  version "1.20.0"
+  sha256 "1462d0494d95565cccb60f73310d3b249764479dbfb732136da86a099830c506"
 
-  url "https://dl.stenografista.com/Stenografista-v#{version}.dmg"
+  url "https://github.com/pantafive/stenografista/releases/download/v#{version}/Stenografista.dmg",
+      verified: "github.com/pantafive/stenografista/"
   name "Stenografista"
   desc "Local recording and transcription for meetings and audio files"
   homepage "https://stenografista.com/"
