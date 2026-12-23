@@ -12,7 +12,7 @@ cask "gitika" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Gitika.app"
 
@@ -28,6 +28,8 @@ cask "gitika" do
   ]
 
   caveats <<~EOS
+    Gitika requires macOS 13.3 or later.
+
     Claude Code and Codex call Gitika from their hooks. Before uninstalling, open
     Settings → AI agents in Gitika and press Disconnect for each connected agent.
   EOS
