@@ -1,6 +1,6 @@
 cask "gitika" do
-  version "0.2.4"
-  sha256 "0777ba6ebd6e1221ffc9557c50aac7254514ad3a713bcd71fe1600a62e652801"
+  version "0.3.0"
+  sha256 "8e4d52dd673d8db299ea445dc8a8556f2264c957399b7739bb2382c559261a82"
 
   url "https://github.com/pantafive/gitika/releases/download/v#{version}/Gitika-#{version}.dmg"
   name "Gitika"
